@@ -3,7 +3,9 @@
 ***
 
 ## Board
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+
+![](https://github.com/AnnaDaSa/Connect_4_AI/blob/main/images/board.png)
+
 ***
 
 ## Heuristic function
